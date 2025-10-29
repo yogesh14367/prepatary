@@ -1,0 +1,2 @@
+# prepatary
+read me file
